@@ -1,0 +1,19 @@
+{
+  "name": "shadow-space-macos",
+  "productName": "Shadow Space 2D",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "electron-packager . ShadowSpace --platform=darwin --arch=x64 --electron-version=11.5.0 --overwrite --icon=icon.icns"
+  },
+  "keywords": [],
+  "author": "Despair",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^11.5.0",
+    "electron-packager": "^17.1.2"
+  }
+}
